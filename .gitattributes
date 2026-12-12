@@ -1,0 +1,3 @@
+# Exclude third-party frontend libraries from language statistics
+SignalRWebUI/wwwroot/Ready-Bootstrap-Dashboard-master/** linguist-vendored
+SignalRWebUI/wwwroot/lib/** linguist-vendored
