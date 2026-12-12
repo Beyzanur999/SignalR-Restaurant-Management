@@ -1,0 +1,55 @@
+@{
+    ViewData["Title"] = "Canlı İstatistikler";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Canlı İstatistikler</h4>
+        <p>Kategori ve ürün sayıları API üzerinden düzenli olarak güncellenir.</p>
+        <p>Bağlantı: <strong id="connstatus">Bağlanıyor</strong></p>
+        <div class="row">
+            <div class="col-md-4"><div class="card"><div class="card-body">
+                <p>Kategori sayısı</p><h3 id="categorycount">—</h3>
+            </div></div></div>
+            <div class="col-md-4"><div class="card"><div class="card-body">
+                <p>Ürün sayısı</p><h3 id="productcount">—</h3>
+            </div></div></div>
+        </div>
+    </div>
+</div>
+<script src="~/lib/microsoft/signalr/signalr-8.0.7/package/dist/browser/signalr.min.js"></script>
+<script>
+    const hubUrl = @Html.Raw(System.Text.Json.JsonSerializer.Serialize((Configuration["ApiBaseUrl"] ?? "http://localhost:5286/").TrimEnd('/') + "/signalrhub"));
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl(hubUrl).withAutomaticReconnect().build();
+    const status = document.getElementById("connstatus");
+    let refreshTimer;
+    connection.on("ReceiveCategoryCount", value => document.getElementById("categorycount").textContent = value);
+    connection.on("ReceiveProductCount", value => document.getElementById("productcount").textContent = value);
+    async function refreshCounts() {
+        if (connection.state !== signalR.HubConnectionState.Connected) return;
+        try {
+            await connection.invoke("SendCategoryCount");
+            await connection.invoke("SendProductCount");
+            status.textContent = "Bağlı";
+        } catch (error) {
+            status.textContent = "Veri alınamadı; API ve veritabanını kontrol edin.";
+            console.error(error);
+        }
+    }
+    connection.onreconnecting(() => status.textContent = "Yeniden bağlanıyor");
+    connection.onreconnected(refreshCounts);
+    connection.onclose(() => status.textContent = "Bağlantı kapandı; sayfayı yenileyin.");
+    connection.start().then(() => {
+        refreshCounts();
+        refreshTimer = setInterval(refreshCounts, 3000);
+    }).catch(error => {
+        status.textContent = "API'ye bağlanılamadı.";
+        console.error(error);
+    });
+    window.addEventListener("pagehide", () => {
+        clearInterval(refreshTimer);
+        connection.stop();
+    });
+</script>

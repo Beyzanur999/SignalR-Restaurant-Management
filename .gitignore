@@ -1,0 +1,34 @@
+# .NET / IDE output
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+*.log
+
+# Local configuration and databases
+**/appsettings.Local.json
+**/appsettings.*.local.json
+.env
+.env.*
+!.env.example
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+# Reproducible package and OS output
+node_modules/
+packages/
+.DS_Store
+Thumbs.db
+*.zip
+*.7z
+*.rar

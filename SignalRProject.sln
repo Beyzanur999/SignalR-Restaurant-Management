@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalRApi", "SignalRApi\SignalRApi.csproj", "{3C28CD74-3AEE-4BF9-A52F-86A391E0FA4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalRWebUI", "SignalRWebUI\SignalRWebUI.csproj", "{0EC069F8-3E6E-483E-BD6A-654D198CC641}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.EntityLayer", "SignalR.EntityLayer\SignalR.EntityLayer.csproj", "{59787041-3C32-4A72-8512-76B721247395}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.DataAccessLayer", "SignalR.DataAccessLayer\SignalR.DataAccessLayer.csproj", "{5038CD24-EBE1-460E-B7F9-7788F1E72958}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.DtoLayer", "SignalR.DtoLayer\SignalR.DtoLayer.csproj", "{3D7BDB2E-7F41-4339-A940-9C979E821EFF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.BusinessLayer", "SignalR.BusinessLayer\SignalR.BusinessLayer.csproj", "{71E1F754-1261-43FB-A867-D375AF22DF7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C28CD74-3AEE-4BF9-A52F-86A391E0FA4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C28CD74-3AEE-4BF9-A52F-86A391E0FA4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C28CD74-3AEE-4BF9-A52F-86A391E0FA4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C28CD74-3AEE-4BF9-A52F-86A391E0FA4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EC069F8-3E6E-483E-BD6A-654D198CC641}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EC069F8-3E6E-483E-BD6A-654D198CC641}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EC069F8-3E6E-483E-BD6A-654D198CC641}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EC069F8-3E6E-483E-BD6A-654D198CC641}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59787041-3C32-4A72-8512-76B721247395}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59787041-3C32-4A72-8512-76B721247395}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59787041-3C32-4A72-8512-76B721247395}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59787041-3C32-4A72-8512-76B721247395}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5038CD24-EBE1-460E-B7F9-7788F1E72958}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5038CD24-EBE1-460E-B7F9-7788F1E72958}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5038CD24-EBE1-460E-B7F9-7788F1E72958}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5038CD24-EBE1-460E-B7F9-7788F1E72958}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D7BDB2E-7F41-4339-A940-9C979E821EFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D7BDB2E-7F41-4339-A940-9C979E821EFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D7BDB2E-7F41-4339-A940-9C979E821EFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D7BDB2E-7F41-4339-A940-9C979E821EFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71E1F754-1261-43FB-A867-D375AF22DF7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71E1F754-1261-43FB-A867-D375AF22DF7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71E1F754-1261-43FB-A867-D375AF22DF7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71E1F754-1261-43FB-A867-D375AF22DF7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F56A8AB3-A0AA-41AA-B0D9-175EB804041E}
+	EndGlobalSection
+EndGlobal

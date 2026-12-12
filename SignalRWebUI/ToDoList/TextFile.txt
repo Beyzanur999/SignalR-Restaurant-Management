@@ -1,0 +1,19 @@
+﻿--CategoryCount
+--ProductCount
+--Aktif Kategori Sayısı
+--Pasif Kategori Sayısı
+
+--Kategori Adına Göre Ürün Sayısı1
+--Kategori Adına Göre Ürün Sayısı2
+
+--Ortalama Fiyat
+--En Yüksek Fiyat
+--En Düşük Fiyat
+--Ortalama Hamburger Fiyatı
+
+--Toplam Şipariş Sayısı
+--Aktif Sipariş Sayısı
+--Son Sipariş Tutarı
+--Kasadaki Tutar
+--Bugünki Kazanç
+--Masa Sayısı
